@@ -1,15 +1,32 @@
 {{ define "main" }}
+    <style>
+        @font-face {
+            font-family: "ascii.rest mono";
+            src: url("{{ "fonts/ascii-rest-mono.woff2" | relURL }}") format("woff2");
+            unicode-range: U+00B0, U+00B7, U+2022, U+2500-259F, U+25CF;
+            font-display: swap;
+        }
+        .ascii-404 {
+            display: inline-block;
+            min-height: 21em;
+            margin: 0;
+            padding: 0;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "ascii.rest mono", monospace;
+            font-size: min(2.6vw, 1rem);
+            font-variant-ligatures: none;
+            letter-spacing: 0;
+            line-height: 1;
+            white-space: pre;
+        }
+    </style>
     <div class="d-flex flex-fill">
         <div class="container-xxl my-auto">
             <div class="text-center">
-                <span class="text-secondary fw-bold">
-                    {{ partial "assets/icon.html" (dict "icon" "fa face-frown fa-10x") }}
-                    <p class="display-1 mt-3 fw-bold">404</p>
-                    <p class="fs-3">{{ T "pageNotFoundTitle" }}</p>
-                </span>
+                <pre id="ascii-404" class="ascii-404" role="img" aria-label="404 — {{ T "pageNotFoundTitle" }}" data-title="{{ T "pageNotFoundTitle" | lower }}"></pre>
                 {{- $home := printf "<a href=\"%s\">%s</a>" ("/" | relLangURL) (T "pageNotFoundHome") -}}
-                <p>{{ T "pageNotFound" $home | safeHTML }}</p>
+                <p class="mt-4 mb-0">{{ T "pageNotFound" $home | safeHTML }}</p>
             </div>
         </div>
     </div>
+    <script type="module" src="{{ "js/ascii-404.js" | relURL }}"></script>
 {{ end }}

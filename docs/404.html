@@ -290,32 +290,34 @@
             </div>
             
                 
+    <style>
+        @font-face {
+            font-family: "ascii.rest mono";
+            src: url("/fonts/ascii-rest-mono.woff2") format("woff2");
+            unicode-range: U+00B0, U+00B7, U+2022, U+2500-259F, U+25CF;
+            font-display: swap;
+        }
+        .ascii-404 {
+            display: inline-block;
+            min-height: 21em;
+            margin: 0;
+            padding: 0;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "ascii.rest mono", monospace;
+            font-size: min(2.6vw, 1rem);
+            font-variant-ligatures: none;
+            letter-spacing: 0;
+            line-height: 1;
+            white-space: pre;
+        }
+    </style>
     <div class="d-flex flex-fill">
         <div class="container-xxl my-auto">
             <div class="text-center">
-                <span class="text-secondary fw-bold">
-                    
-
-
-
-
-
-
-
-
-
-    
-
-    <!-- <i class="fa fa-face-frown fa-10x"></i> --><svg class="svg-inline--fa fa fa-face-frown fa-10x" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 512 512"><path d="M464 256A208 208 0 1 0 48 256a208 208 0 1 0 416 0zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zM174.6 384.1c-4.5 12.5-18.2 18.9-30.7 14.4s-18.9-18.2-14.4-30.7C146.9 319.4 198.9 288 256 288s109.1 31.4 126.6 79.9c4.5 12.5-2 26.2-14.4 30.7s-26.2-2-30.7-14.4C328.2 358.5 297.2 336 256 336s-72.2 22.5-81.4 48.1zM144.4 208a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm192-32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
-
-    &nbsp;
-
-                    <p class="display-1 mt-3 fw-bold">404</p>
-                    <p class="fs-3">Page not found</p>
-                </span><p>The page you are looking for does not exist or another error occurred.<br><br>Try going back to my <a href="/">home page</a>.</p>
+                <pre id="ascii-404" class="ascii-404" role="img" aria-label="404 — Page not found" data-title="page not found"></pre><p class="mt-4 mb-0">The page you are looking for does not exist or another error occurred.<br><br>Try going back to my <a href="/">home page</a>.</p>
             </div>
         </div>
     </div>
+    <script type="module" src="/js/ascii-404.js"></script>
 
 
     
