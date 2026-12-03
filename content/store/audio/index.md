@@ -36,7 +36,7 @@ If you don’t know how to install Unity 6, follow this [official tutorial](http
 #
 ---
 ## 🎛️ Effects {#effects}
-{{< asset-header youtube="X_mpNxn11KY" store="" warn="assets used in video and demo are not included">}}
+{{< asset-header youtube="X_mpNxn11KY" store="https://assetstore.unity.com/packages/audio/sound-fx/audio-effects-438944" warn="assets used in video and demo are not included">}}
 
 '**Audio: Effects**' is a library of **73 real-time audio effects** for Unity. Every effect is a component: add it to the GameObject of an **AudioSource** to process that sound only, or to the **AudioListener** to process the whole mix.
 
