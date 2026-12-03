@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Copyright © 2024 Fronkon Games</copyright>
-    <lastBuildDate>Tue, 06 Oct 2026 02:13:01 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 03 Nov 2026 17:56:27 +0100</lastBuildDate>
     <atom:link href="https://fronkongames.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Burst</title>
@@ -101,6 +101,20 @@
       <description></description>
     </item>
     <item>
+      <title>Audio</title>
+      <link>https://fronkongames.github.io/tags/audio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/audio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Button</title>
+      <link>https://fronkongames.github.io/tags/button/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/button/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Camera</title>
       <link>https://fronkongames.github.io/tags/camera/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -122,6 +136,55 @@
       <description></description>
     </item>
     <item>
+      <title>Clicks</title>
+      <link>https://fronkongames.github.io/tags/clicks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/clicks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Compressor</title>
+      <link>https://fronkongames.github.io/tags/compressor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/compressor/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Delay</title>
+      <link>https://fronkongames.github.io/tags/delay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/delay/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Distortion</title>
+      <link>https://fronkongames.github.io/tags/distortion/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/distortion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dsp</title>
+      <link>https://fronkongames.github.io/tags/dsp/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/dsp/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Effects</title>
+      <link>https://fronkongames.github.io/tags/effects/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/effects/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Eq</title>
+      <link>https://fronkongames.github.io/tags/eq/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/eq/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Fade</title>
       <link>https://fronkongames.github.io/tags/fade/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -136,10 +199,38 @@
       <description></description>
     </item>
     <item>
+      <title>Filter</title>
+      <link>https://fronkongames.github.io/tags/filter/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/filter/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Gamejam</title>
       <link>https://fronkongames.github.io/tags/gamejam/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://fronkongames.github.io/tags/gamejam/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gamepad</title>
+      <link>https://fronkongames.github.io/tags/gamepad/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/gamepad/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Haptics</title>
+      <link>https://fronkongames.github.io/tags/haptics/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/haptics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Keyboard</title>
+      <link>https://fronkongames.github.io/tags/keyboard/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/keyboard/</guid>
       <description></description>
     </item>
     <item>
@@ -157,6 +248,27 @@
       <description></description>
     </item>
     <item>
+      <title>Reverb</title>
+      <link>https://fronkongames.github.io/tags/reverb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/reverb/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sfx</title>
+      <link>https://fronkongames.github.io/tags/sfx/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/sfx/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sound</title>
+      <link>https://fronkongames.github.io/tags/sound/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/sound/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Transition</title>
       <link>https://fronkongames.github.io/tags/transition/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -168,6 +280,20 @@
       <link>https://fronkongames.github.io/tags/transitions/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://fronkongames.github.io/tags/transitions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ui</title>
+      <link>https://fronkongames.github.io/tags/ui/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/ui/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Voice</title>
+      <link>https://fronkongames.github.io/tags/voice/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://fronkongames.github.io/tags/voice/</guid>
       <description></description>
     </item>
     <item>
@@ -287,13 +413,6 @@
       <link>https://fronkongames.github.io/tags/translator/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://fronkongames.github.io/tags/translator/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Voice</title>
-      <link>https://fronkongames.github.io/tags/voice/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://fronkongames.github.io/tags/voice/</guid>
       <description></description>
     </item>
     <item>

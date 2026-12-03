@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Clicks on Fronkon Games</title>
+    <link>https://fronkongames.github.io/tags/clicks/</link>
+    <description>Recent content in Clicks on Fronkon Games</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>Copyright © 2024 Fronkon Games</copyright>
+    <lastBuildDate>Thu, 01 Jan 1970 01:00:07 +0100</lastBuildDate>
+    <atom:link href="https://fronkongames.github.io/tags/clicks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Audio</title>
+      <link>https://fronkongames.github.io/store/audio/</link>
+      <pubDate>Thu, 01 Jan 1970 01:00:07 +0100</pubDate>
+      <guid>https://fronkongames.github.io/store/audio/</guid>
+      <description>Audio is half of the experience of a game. Players rarely notice good sound, but they always feel it: a punchy hit makes combat satisfying, a well-placed reverb tells you how big a cave is before you see its walls, a muffled radio voice builds tension, and a responsive interface feels polished in every click.</description>
+    </item>
+  </channel>
+</rss>

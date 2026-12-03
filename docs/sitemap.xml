@@ -21,10 +21,10 @@
     <lastmod>2026-07-04T00:37:22+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/</loc>
-    <lastmod>2026-10-06T02:13:01+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/unity/</loc>
-    <lastmod>2026-10-06T02:13:01+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/urp/</loc>
     <lastmod>2026-07-04T00:37:22+02:00</lastmod>
@@ -60,7 +60,16 @@
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/store/</loc>
-    <lastmod>2026-10-06T02:13:01+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/audio/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/store/audio/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/button/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/camera/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
@@ -74,17 +83,50 @@
     <loc>https://fronkongames.github.io/tags/cinematic/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
+    <loc>https://fronkongames.github.io/tags/clicks/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/compressor/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/delay/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/distortion/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/dsp/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/effects/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/eq/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
     <loc>https://fronkongames.github.io/tags/fade/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/film/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
+    <loc>https://fronkongames.github.io/tags/filter/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
     <loc>https://fronkongames.github.io/tags/gamejam/</loc>
     <lastmod>2025-04-11T14:34:02+02:00</lastmod>
   </url><url>
+    <loc>https://fronkongames.github.io/tags/gamepad/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
     <loc>https://fronkongames.github.io/projects/steam-games-dataset/</loc>
     <lastmod>2025-04-11T14:34:02+02:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/haptics/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/keyboard/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/python/</loc>
     <lastmod>2025-04-11T14:34:02+02:00</lastmod>
@@ -92,11 +134,26 @@
     <loc>https://fronkongames.github.io/tags/realtime/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
+    <loc>https://fronkongames.github.io/tags/reverb/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/sfx/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/sound/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
     <loc>https://fronkongames.github.io/tags/transition/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/transitions/</loc>
     <lastmod>2026-08-31T01:51:38+02:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/ui/</loc>
+    <lastmod>1970-01-01T01:00:07+01:00</lastmod>
+  </url><url>
+    <loc>https://fronkongames.github.io/tags/voice/</loc>
+    <lastmod>2026-10-06T02:13:01+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/ai/</loc>
     <lastmod>2026-10-06T02:13:01+02:00</lastmod>
@@ -158,9 +215,6 @@
     <loc>https://fronkongames.github.io/store/true-ballistics/</loc>
     <lastmod>2026-09-07T18:08:55+02:00</lastmod>
   </url><url>
-    <loc>https://fronkongames.github.io/tags/voice/</loc>
-    <lastmod>2026-10-06T02:13:01+02:00</lastmod>
-  </url><url>
     <loc>https://fronkongames.github.io/tags/weapon/</loc>
     <lastmod>2026-09-07T18:08:55+02:00</lastmod>
   </url><url>
@@ -192,16 +246,16 @@
     <lastmod>2026-08-01T02:48:40+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/glitch/</loc>
-    <lastmod>2026-06-24T22:56:13+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/store/glitches/</loc>
-    <lastmod>2026-06-24T22:56:13+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/blog/submarines/</loc>
     <lastmod>2026-07-04T00:37:22+02:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/hack/</loc>
-    <lastmod>2026-06-24T22:56:13+02:00</lastmod>
+    <lastmod>2026-11-03T17:56:27+01:00</lastmod>
   </url><url>
     <loc>https://fronkongames.github.io/tags/letterboxd/</loc>
     <lastmod>2026-08-01T02:48:40+02:00</lastmod>

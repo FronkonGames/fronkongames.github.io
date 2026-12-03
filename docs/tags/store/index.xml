@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Copyright © 2024 Fronkon Games</copyright>
-    <lastBuildDate>Tue, 06 Oct 2026 02:13:01 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 03 Nov 2026 17:56:27 +0100</lastBuildDate>
     <atom:link href="https://fronkongames.github.io/tags/store/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>LUTs</title>
@@ -15,6 +15,13 @@
       <pubDate>Thu, 01 Jan 1970 01:00:08 +0100</pubDate>
       <guid>https://fronkongames.github.io/store/luts/</guid>
       <description>Thanks to LUTs you can completely transform the look of your games, making them more coherent with your artistic preferences.</description>
+    </item>
+    <item>
+      <title>Audio</title>
+      <link>https://fronkongames.github.io/store/audio/</link>
+      <pubDate>Thu, 01 Jan 1970 01:00:07 +0100</pubDate>
+      <guid>https://fronkongames.github.io/store/audio/</guid>
+      <description>Audio is half of the experience of a game. Players rarely notice good sound, but they always feel it: a punchy hit makes combat satisfying, a well-placed reverb tells you how big a cave is before you see its walls, a muffled radio voice builds tension, and a responsive interface feels polished in every click.</description>
     </item>
     <item>
       <title>Camera Transitions</title>
