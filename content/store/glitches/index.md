@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/glitches.jpg
+fx: glitch
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/glitches-bundle-295977"
+demo: "https://fronkongames.github.io/demos-glitches/corruptmemory/"
 ---
 
 '**[Glitches](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/glitches-bundle-295977?aid=1101l9zFC&utm_source=aff)**' is a collection of cinematic distortion and glitch effects to enhance visual storytelling in games and interactive experiences. Contains the following assets:

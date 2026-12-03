@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/weird.jpg
+fx: wobble
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/weird-bundle-349038"
+demo: "https://fronkongames.github.io/demos-weird/firetunnel/"
 ---
 
 '**[Weird](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/weird-bundle-349038?aid=1101l9zFC&utm_source=aff)**' is a collection of **fullscreen post-processing effects** designed to add surreal, psychedelic, and artistic visual treatments to your games. From hypnotic fire tunnels to reality-warping distortions and ethereal auras, give your projects that extra edge in horror, magic, and psychedelic experiences.

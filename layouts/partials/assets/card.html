@@ -205,7 +205,19 @@
     </div>
 {{- else -}}
     <!-- Render stacked / default card -->
-    <div class="card {{ $colorStyle }} {{ $class }} text-{{ $align }}">
+    {{- $fgFx := "" -}}
+    {{- $fgBadges := slice -}}
+    {{- with $page -}}
+        {{- if eq .Section "store" -}}
+            {{- $fgFx = .Params.fx | default "" -}}
+            {{- with .Params.badges }}{{ $fgBadges = . }}{{ end -}}
+            {{- if and (not (in $fgBadges "new")) (not (in $fgBadges "updated")) (gt .Lastmod.Year 2000) (lt (now.Sub .Lastmod).Hours 720.0) -}}
+                {{- $fgBadges = $fgBadges | append "updated" -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end }}
+    <div class="card {{ $colorStyle }} {{ $class }} text-{{ $align }}{{ with $fgFx }} fg-fx fg-fx--{{ . }}{{ end }}">
+        {{- with $fgBadges }}<div class="fg-badges">{{ range . }}<span class="fg-badge fg-badge--{{ . }}">{{ upper . }}</span>{{ end }}</div>{{ end -}}
         {{- if $thumbnail -}}
             {{- partial $hook (dict "url" $thumbnail "ratio" (or $ratio "16x9") "sizes" $sizes "wrapper" "card-img-wrap" "class" "card-img-top card-img-bg" "title" (or $alt $title) "loading" $loading) -}}
         {{- else if $icon -}}

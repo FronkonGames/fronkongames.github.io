@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/artistic.jpg
+fx: paint
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/artistic-bundle-272266"
+demo: "https://fronkongames.github.io/demos-artistic/onebit/"
 ---
 
 '**[Artistic](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/artistic-bundle-272266?aid=1101l9zFC&utm_source=aff)**' is a collection of cinematic and stylized post-processing effects to enhance visual storytelling in games and interactive experiences. Contains the following assets:

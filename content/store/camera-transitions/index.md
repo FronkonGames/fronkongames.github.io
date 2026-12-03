@@ -9,6 +9,9 @@ metadata: none
 showImage: false
 thumbnail:
   url: img/camera-transitions.jpg
+fx: warp
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/camera-transitions-293650"
+demo: "https://fronkongames.github.io/demo-camera-transitions/"
 ---
 {{< asset-header youtube="8eKo8r3TG44" store="https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/camera-transitions-293650" demo="https://fronkongames.github.io/demo-camera-transitions/" warn="assets used in video and demo are not included">}}
 

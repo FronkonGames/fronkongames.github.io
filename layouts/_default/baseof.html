@@ -35,6 +35,7 @@
         {{ block "head" . }}{{ end -}}
         <!-- Add custom CSS for animations and effects -->
         <link rel="stylesheet" href="{{ "css/custom-effects.css" | relURL }}">
+        <link rel="stylesheet" href="{{ "css/fg-visuals.css" | relURL }}">
     </head>
 
     <body>
@@ -67,6 +68,7 @@
             {{- partial "footer/optional-scripts.html" . -}}
             <!-- Add custom JS for animations and effects -->
             <script src="{{ "js/custom-effects.js" | relURL }}"></script>
+            <script src="{{ "js/fg-visuals.js" | relURL }}" defer></script>
         </div>
     </body>
 </html>

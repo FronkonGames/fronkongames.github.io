@@ -1,0 +1,28 @@
+{{- /*
+  Before / after comparison slider.
+  Usage: {{< compare before="original.jpg" after="effect.jpg" labelBefore="Original" labelAfter="VHS" start="50" wrapper="col-10 mx-auto" >}}
+  before/after can be page resources (same folder as index.md) or absolute URLs.
+*/ -}}
+{{- $before := .Get "before" -}}
+{{- $after := .Get "after" -}}
+{{- if or (not $before) (not $after) -}}
+  {{- errorf "shortcode [compare] - 'before' and 'after' are required: %s" .Position -}}
+{{- end -}}
+{{- $labelBefore := .Get "labelBefore" | default "Before" -}}
+{{- $labelAfter := .Get "labelAfter" | default "After" -}}
+{{- $start := .Get "start" | default "50" -}}
+{{- $wrapper := .Get "wrapper" | default "col-10 mx-auto" -}}
+{{- $beforeURL := $before -}}
+{{- with .Page.Resources.GetMatch $before }}{{ $beforeURL = .RelPermalink }}{{ end -}}
+{{- $afterURL := $after -}}
+{{- with .Page.Resources.GetMatch $after }}{{ $afterURL = .RelPermalink }}{{ end -}}
+<div class="{{ $wrapper }}">
+  <div class="fg-compare" style="--pos: {{ $start }}%;">
+    <img src="{{ $afterURL }}" alt="{{ $labelAfter }}" loading="lazy">
+    <div class="fg-compare__before"><img src="{{ $beforeURL }}" alt="{{ $labelBefore }}" loading="lazy"></div>
+    <span class="fg-compare__label fg-compare__label--before">{{ $labelBefore }}</span>
+    <span class="fg-compare__label fg-compare__label--after">{{ $labelAfter }}</span>
+    <input class="fg-compare__range" type="range" min="0" max="100" value="{{ $start }}" aria-label="{{ $labelBefore }} / {{ $labelAfter }}">
+    <div class="fg-compare__handle"></div>
+  </div>
+</div>

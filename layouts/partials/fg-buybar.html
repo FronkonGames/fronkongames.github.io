@@ -1,0 +1,18 @@
+{{- /* Sticky buy bar for store pages. Params: store, demo (front matter). */ -}}
+{{- $page := . -}}
+{{- $store := $page.Params.store -}}
+{{- $demo := $page.Params.demo -}}
+<div class="fg-buybar" aria-hidden="true">
+  <div class="container-xxl fg-buybar__inner">
+    <span class="fg-buybar__title">{{ $page.Title }}</span>
+    {{- with $demo }}
+    <a class="btn btn-sm btn-outline-primary" href="{{ . }}" target="_blank" rel="noopener noreferrer" tabindex="-1">DEMO</a>
+    {{- end }}
+    {{- if $store }}
+    <a class="btn btn-sm btn-primary" href="{{ printf "%s?aid=1101l9zFC&utm_source=aff" $store }}" target="_blank" rel="noopener noreferrer" tabindex="-1">STORE</a>
+    {{- else }}
+    <a class="btn btn-sm btn-primary" href="https://assetstore.unity.com/publishers/62716?aid=1101l9zFC&utm_source=aff" target="_blank" rel="noopener noreferrer" tabindex="-1">MORE ASSETS</a>
+    {{- end }}
+    <a class="fg-buybar__top" href="#" tabindex="-1" title="Top">&#9650;</a>
+  </div>
+</div>

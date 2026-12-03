@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/localai.jpg
+fx: scan
+badges: ["bundle"]
+store: ""
+demo: "https://fronkongames.github.io/demos-local-ai/moderator/"
 ---
 
 '**Local AI**' is a collection of **AI tools** that run entirely on your computer.

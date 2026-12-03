@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/retro.jpg
+fx: crt
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/retro-bundle-245493"
+demo: "https://fronkongames.github.io/demos-retro/vhs/"
 ---
 
 '**[Retro](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/retro-bundle-245493?aid=1101l9zFC&utm_source=aff)**' is a comprehensive collection of **retro-style post-processing effects**, designed to transform modern 3D visuals into nostalgic retro aesthetics. It consists of the following effects:

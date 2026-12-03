@@ -10,6 +10,10 @@ modules: ["mgallery"]
 showImage: true
 thumbnail:
   url: img/luts.jpg
+fx: hue
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/luts-bundle-282899"
+demo: "https://fronkongames.github.io/demos-luts/cyberpunk/"
 ---
 
 Thanks to LUTs you can completely transform the look of your games, making them more coherent with your artistic preferences.

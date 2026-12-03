@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/audio.jpg
+fx: wave
+badges: ["new", "bundle"]
+store: ""
+demo: ""
 ---
 
 Audio is half of the experience of a game. Players rarely notice good sound, but they always feel it: a punchy hit makes combat satisfying, a well-placed reverb tells you how big a cave is before you see its walls, a muffled radio voice builds tension, and a responsive interface feels polished in every click. Sound guides attention, gives feedback and creates atmosphere, and when it is missing or flat, even the best visuals feel empty.

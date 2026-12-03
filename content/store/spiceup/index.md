@@ -9,6 +9,10 @@ metadata: none
 showImage: true
 thumbnail:
   url: img/spiceup.jpg
+fx: heat
+badges: ["bundle"]
+store: "https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-bundle-262333"
+demo: "https://fronkongames.github.io/demos-spiceup/damage/"
 ---
 
 '**[Spice Up](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-bundle-262333?aid=1101l9zFC&utm_source=aff)**' is a collection of **fullscreen post-processing effects** designed to add impact, distortion, feedback, and stylized camera treatment to first-person and VR games. Each effect can be used as a standalone package, but inside the bundle they share the same URP workflow, volume-driven runtime model, and editor conventions.

@@ -1,3 +1,4 @@
+{{- if and (eq .Section "store") (eq .Kind "page") }}{{ partial "fg-buybar.html" . }}{{ end -}}
 {{- partial "single/thumbnail.html" (dict "page" . "wrapper" "mb-5") -}}
 
 {{ partial "utilities/ProcessContent" (dict "page" .Page "raw" .RawContent) }}

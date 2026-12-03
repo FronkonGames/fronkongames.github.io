@@ -188,7 +188,8 @@
 
 # toml-docs-start theme-colors
 [style]
-    primary = "#f4a410"
+    primary = "#f2920b"
+    #primary = "#f4a410"
     #primary = "#d43900"
     secondary = "#6c757d"
     success = "#198754"
