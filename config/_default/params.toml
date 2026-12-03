@@ -92,21 +92,15 @@
 
 [[sharing.providers]]
     name = "Twitter"
-    url = "https://twitter.com/home?status={url}"
+    url = "https://x.com/intent/post?url={url}"
     icon = "fab x-twitter"
     weight = 20
 
 [[sharing.providers]]
     name = "Bluesky"
-    url = "https://bsky.app/profile/{url}.bsky.social"
+    url = "https://bsky.app/intent/compose?text={url}"
     icon = "fab bluesky"
     weight = 22
-
-[[sharing.providers]]
-    name = "Instagram"
-    url = "https://www.instagram.com/{url}/"
-    icon = "fab instagram"
-    weight = 25
 
 [[sharing.providers]]
     name = "Facebook"
@@ -221,7 +215,7 @@
 [schema]
     type = "Organization"
     name = "Fronkon Games"
-    locale = "es-ES"
+    locale = "en-US"
     twitter = "https://x.com/fronkongames"
     instagram = "https://www.instagram.com/fronkongames/"
     linkedIn = "https://www.linkedin.com/in/martinbr"

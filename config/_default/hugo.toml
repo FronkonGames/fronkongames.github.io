@@ -1,6 +1,6 @@
 # toml-docs-start main
 title = "Fronkon Games"
-copyright = "Copyright © 2024 Fronkon Games"
+copyright = "Copyright © Fronkon Games"
 paginate = 9
 enableGitInfo = true
 publishDir = "docs"

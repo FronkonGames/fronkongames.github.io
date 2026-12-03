@@ -193,6 +193,41 @@
       ]
     },
     {{ end -}}
+    {{ if and (eq .Kind "page") (eq .Section "store") -}}
+        {
+          "@type": "SoftwareApplication",
+          "@id": {{ print .Permalink "#/schema/software/1" }},
+          "name": "{{ .Title }}",
+          "description": "{{ .Description }}",
+          "url": {{ .Permalink }},
+          "applicationCategory": "DeveloperApplication",
+          "applicationSubCategory": "Unity asset",
+          "operatingSystem": {{ .Params.platforms | default "Windows, macOS, Linux" }},
+          {{ with .Params.version -}}
+          "softwareVersion": {{ . }},
+          {{ end -}}
+          {{ with .Params.price -}}
+          "offers": {
+            "@type": "Offer",
+            "price": {{ printf "%v" . }},
+            "priceCurrency": {{ $.Params.currency | default "USD" }},
+            "availability": "https://schema.org/InStock",
+            "url": {{ $.Params.store | default $.Permalink }}
+          },
+          {{ end -}}
+          "dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
+          "image": {
+            "@id": {{ print .Permalink "#/schema/image/2" }}
+          },
+          "publisher": {
+            "@id": {{ print $baseURL "#/schema/organization/1" }}
+          },
+          "author": {
+            "@type": "Person",
+            "name": {{ .Params.author | default "Martin Bustos" }}
+          }
+        },
+    {{ end -}}
     {
       "@context": "https://schema.org",
       "@graph": [

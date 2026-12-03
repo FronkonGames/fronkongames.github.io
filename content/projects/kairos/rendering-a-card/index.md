@@ -301,11 +301,11 @@ To create a rain effect, I will use a rain texture that is '**seamless**', meani
 
 The final effect would look something like this:
 
-{{< gif src="valeria.gif" scale="70">}}
+{{< video src="valeria.webm" type="video/webm" loop=true autoplay=true scale="70" >}}
 
 By changing the texture to a fog texture, and scrolling on the horizontal axis we can get a fog effect like this:
 
-{{< gif src="herrick.gif" scale="70">}}
+{{< video src="herrick.webm" type="video/webm" loop=true autoplay=true scale="70" >}}
 
 Finally, we need to add something fundamental: text. For this, we will use [TextMeshPro](https://docs.unity3d.com/Manual/com.unity.textmeshpro.html), as it provides much better quality and more options than Unity's default text. To install it, simply add it using the 'Package Manager'.
 
