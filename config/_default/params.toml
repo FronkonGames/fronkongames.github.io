@@ -148,7 +148,7 @@
         header = "none"
         footer = "none"
         orientation = "stacked"
-        style = "border-0 card-zoom card-body-margin"
+        style = "border-0 card-zoom card-body-margin bg-transparent"
         homepage = 6
         separator = true
     [sections.projects]
