@@ -142,6 +142,7 @@
         sort = "date"
         reverse = false
         cols = 3
+        background = "body-secondary"
         color = ""
         padding = "0"
         header = "none"
