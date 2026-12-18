@@ -4,6 +4,11 @@
   weight = 10
 
 [[main]]
+  name = "BOOKS"
+  pageRef = "/books/"
+  weight = 15
+
+[[main]]
   name = "PROJECTS"
   pageRef = "/projects/"
   weight = 20

@@ -43,7 +43,7 @@
 
 # toml-docs-start home
 [home]
-    sections = ["store", "projects", "blog"]
+    sections = ["store", "books", "projects", "blog"]
     fullCover = false
     centerHeadline = false
     style = ""
@@ -136,6 +136,19 @@
         orientation = "stacked"
         style = "border-0 card-zoom card-body-margin"
         homepage = 12
+        separator = true
+    [sections.books]
+        title = "Books"
+        sort = "date"
+        reverse = false
+        cols = 3
+        color = ""
+        padding = "0"
+        header = "none"
+        footer = "none"
+        orientation = "stacked"
+        style = "border-0 card-zoom card-body-margin"
+        homepage = 6
         separator = true
     [sections.projects]
         title = "Projects"
