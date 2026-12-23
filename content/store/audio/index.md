@@ -22,9 +22,7 @@ Audio is half of the experience of a game. Players rarely notice good sound, but
 It consists of the following assets:
 
 * [🎛️ Effects](#effects), 73 real-time audio effects for AudioSources and the AudioListener, with 347 presets.
-<!--
 * [🖱️ Real Clicks](#real-clicks), 84 multi-sampled click sounds of keyboards, mice, gamepads, toggles and more.
--->
 * _and more to come..._
 
 ## Requirements
@@ -1893,21 +1891,20 @@ Effects work with any channel count up to 8. Per-channel effects (filters, dynam
 * Standalone loudness meters or spectrum analysers (meters are inside the effects that need them).
 * Pitch correction, spectral denoise and a linear-phase EQ.
 * No host tempo: the Trance Gate starts its pattern when it is enabled or reset (call `ResetState()` to re-align it).
-<!--
 ---
 ## 🖱️ Real Clicks {#real-clicks}
-{{< asset-header store="" >}}
+{{< asset-header youtube="XvD4vDzZTGQ" store="https://assetstore.unity.com/packages/audio/sound-fx/audio-real-clicks-450990" demo="https://fronkongames.github.io/demos-audio/real-clicks/" warn="assets used in video and demo are not included">}}
 
 '**Audio: Real Clicks**' is a collection of **84 multi-sampled click sounds** recorded from real devices: keyboards, mice, gamepads, toggles and other curious objects. Add a component to your button and it will sound like a real one.
 
 * **990 clips.** Every preset has several **press** and **release** variations, so repeated clicks never sound the same.
 * **5 categories.** Keyboard (41), Mouse (9), Gamepad (12), Toggle (8) and Misc (14).
 * **Every UI system.** uGUI, UI Toolkit and the **Input System**, for keys and buttons outside the UI.
-* **Pressure and bursts.** Soft presses play softer, and fast bursts of clicks do not get loud.
+* **Volume, hover, pressure and bursts.** Per-component volume multiplier, automatic hover playback, soft presses playing softer, and fast bursts attenuated so rapid clicks never get harsh.
 * **Real return time.** The release sound plays when the key returns, like a physical one.
 * **Haptics.** Gamepad rumble (and vibration on mobile) in the same frame as the press sound.
-* **No allocations.** A shared pool of 16 voices for all the components.
-* **Unified loudness.** All the presets are level-matched, so you can mix them without touching the volume.
+* **No allocations.** A public shared pool (`ClickVoices`) of 16 voices with mixer routing, pause-menu playback and independent 3D transforms.
+* **Unified loudness.** All presets are level-matched (-29.9 dBFS RMS median) with true-peak protection, so you can mix them without touching the volume.
 
 #### Requisites
 
@@ -1916,28 +1913,44 @@ To ensure optimal performance and compatibility, your project must meet the foll
 * **Unity:** 6000.3 or higher.
 * **uGUI** 2.0.0 (`com.unity.ugui`). The package pulls this in as a dependency.
 * **Input System** (optional). Only needed for `ClickInput` and gamepad haptics.
+* **Platforms:** all platforms supported by Unity, including **WebGL** and **mobile**.
 
 #### Installation Guide
 
 1. Import **Audio: Real Clicks**. No additional setup is required.
-2. Add the component for your UI system to the control:
-   * **ClickCanvas** to a uGUI Button, Toggle or any other `Selectable`.
-   * **ClickLegacy** to a uGUI Button, Toggle, Slider, Dropdown, Scrollbar or InputField.
-   * **ClickUIToolkit** to the GameObject with the `UIDocument`.
-   * **ClickInput** to any GameObject, and assign it an Input System action.
-3. Select the sound **Type** and **Device** in the inspector.
+2. Select a GameObject and add the component from **Add Component → Fronkon Games → Audio → Real Clicks → _component_**:
+   * **ClickCanvas** on a uGUI Button, Toggle or any other `Selectable`.
+   * **ClickLegacy** on a uGUI Button, Toggle, Slider, Dropdown, Scrollbar or InputField.
+   * **ClickUIToolkit** on the GameObject with the `UIDocument`.
+   * **ClickInput** on any GameObject, and assign it an Input System action.
+3. Select the sound **Type** and **Device** in the inspector (or assign a custom **Preset Data** asset), and audition it right away with **Preview Press** / **Preview Release**.
 4. Press Play and click!
 
 #### Components
 
-{{< table >}}
-| | |
-|---|---|
-| **ClickCanvas** | Requires a `Selectable` on the same GameObject. Pointer down plays the press and pointer up plays the release. Keyboard / gamepad **Submit** plays both. |
-| **ClickLegacy** | Like **ClickCanvas**, but it only plays while the control is **interactable**. |
-| **ClickUIToolkit** | Requires a `UIDocument`. With no **Target Name** it handles pointer and navigation events from every focusable control in the document. Set **Target Name** to restrict it to a named element or its descendants. |
-| **ClickInput** | Plays from an Input System action: its start plays the press and its cancel plays the release. The press pressure is read from the action, so a lightly pressed analog trigger plays softer. Only compiled when the Input System is active (`ENABLE_INPUT_SYSTEM`). |
-{{< /table >}}
+##### ClickCanvas
+
+Requires a `Selectable` on the same GameObject. Pointer down plays the press, pointer up plays the release, pointer enter plays the optional **Hover data**, and keyboard / gamepad **Submit** plays both press and release — all gated on `IsInteractable()`.
+
+{{< image src="real-clicks/ClickCanvas.png" wrapper="col-6 mx-auto">}}
+
+##### ClickLegacy
+
+Backwards-compatible alias that inherits directly from **ClickCanvas** (identical press, release, hover and interactable handling).
+
+{{< image src="real-clicks/ClickLegacy.png" wrapper="col-6 mx-auto">}}
+
+##### ClickUIToolkit
+
+Requires a `UIDocument`. With no **Target Name** it handles pointer down/up (including `Button` pointer capture), optional hover on pointer enter, and navigation submit from every enabled focusable control in the document. Set **Target Name** to restrict handling to a named element or its descendants.
+
+{{< image src="real-clicks/ClickUIToolkit.png" wrapper="col-6 mx-auto">}}
+
+##### ClickInput
+
+Plays from an `InputActionReference`: its start plays the press and its cancel plays the release. The press pressure is evaluated from the triggering control magnitude, so a lightly pressed analog trigger plays softer. Compiled only when the Input System is active (`ENABLE_INPUT_SYSTEM`).
+
+{{< image src="real-clicks/ClickInput.png" wrapper="col-6 mx-auto">}}
 
 All of them share these settings:
 
@@ -1946,42 +1959,88 @@ All of them share these settings:
 |---|---|
 | **Type** | Sound category: Keyboard, Mouse, Gamepad, Toggle or Misc. |
 | **Device** | The preset of that category (see [presets](#click-presets)). |
+| **Preset Data** | Direct `ClickData` asset reference. Kept in sync with **Type** / **Device**, or assign your own custom asset. |
+| **Volume** [0-1] | Volume multiplier for this component. Default: 1. |
 | **Return time** | Seconds the button takes to return after the release. The release sound plays when it returns; a new press before that skips it. 0 = play immediately. Default: 0.15. |
 | **Min pressure volume** [0-1] | Volume of the softest press, used when the press pressure is low. Default: 0.4. |
 | **Burst window** | Presses closer together than this many seconds are played softer, so fast bursts do not get loud. 0 = disabled. Default: 0.25. |
 | **Burst attenuation** [0-1] | Maximum volume reduction applied to presses inside the burst window. Default: 0.4. |
+| **Avoid repeat last** | Avoids playing the exact same clip variation twice in a row when multiple clips exist. Default: on. |
+| **Hover data** | Optional `ClickData` preset played automatically on pointer enter (at 70% of the component's **Volume**). |
 | **Haptics** | Vibrate the gamepad (or the device on mobile) in sync with the press sound. Default: off. |
 | **Haptic intensity** [0-1] | Motor strength of the vibration on a full press. Default: 0.3. |
 | **Haptic duration** | Seconds the gamepad vibrates on each press. Default: 0.05. |
 {{< /table >}}
 
+`ClickInput` also includes **Manage Action Lifetime** (default: off), which automatically enables its `InputActionReference` if it was disabled and disables it again in `OnDisable`.
+
+{{< alert color="info" >}}
+The **Preview Press** and **Preview Release** buttons in the inspector (and on `ClickData` assets) automatically disable when a slot has no clips and fall back to Unity's internal `AudioUtil` preview, so auditioning works even when the open scene has no `AudioListener`.
+{{< /alert >}}
+
+#### Demo
+
+Open `Demo/RealClicksDemo.unity` and press Play to explore the full library in an interactive UI Toolkit playground:
+
+{{< image src="real-clicks/RealClicksDemo.png" wrapper="col-10 mx-auto">}}
+
+* Browse all **84 presets** with **↑ / ↓** arrows, **A–Z / Z–A** sorting and **5 category filter toggles** (`Keyboard`, `Mouse`, `Gamepad`, `Toggle`, `Misc`).
+* Inspect each sound's title, description, **Category → Device** enum name (ready to select in the inspector) and clip counts inside **About This Sound**.
+* Click the central **Press me!** button (or press `Space` / `Enter`) and watch the played variation light up across the **8-pad Press & Release** grids. Click any numbered pad to audition that exact clip.
+* Tweak **Random Pitch** (`0.0 – 0.5`) live without modifying preset assets, and toggle **Lofi** to hear the clicks through a lightweight retro filter (sample-rate hold, low-pass and soft saturation).
+
 #### API
 
-Namespace: `FronkonGames.AudioFX.RealClicks`.
+Namespace: `FronkonGames.Audio.RealClicks`.
 
-The components play automatically, but you can also play the sounds from your own event handlers:
+The components play automatically, but you can also drive playback, subscribe to variation events, or configure global mixer routing from your scripts:
 
 ```csharp
-using FronkonGames.AudioFX.RealClicks;
+using FronkonGames.Audio.RealClicks;
 
+// Global routing and pause-menu playback.
+ClickVoices.OutputMixerGroup = uiMixerGroup;
+ClickVoices.MasterVolume = 0.85f;
+ClickVoices.IgnoreListenerPause = true;
+
+// Per-component control and events.
 ClickCanvas click = GetComponent<ClickCanvas>();
+click.Volume = 0.9f;
+click.PressPlayed += (index, clip) => Debug.Log($"Press #{index}: {clip.name}");
+click.ReleasePlayed += (index, clip) => Debug.Log($"Release #{index}: {clip.name}");
 
-click.PlayPress();      // Full pressure.
-click.PlayPress(0.3f);  // Soft press (0..1).
-click.PlayRelease();    // Plays after the return time.
+click.PlayPress();               // Full pressure.
+click.PlayPress(0.3f);           // Soft press (0..1).
+click.PlayRelease();             // Plays after Return time.
+click.PlayHover();               // Plays HoverData if assigned.
+click.PlayToggle(isOn);          // Press for on, release for off.
+click.PlayClipAt(false, 2);      // Plays press clip at index 2.
 ```
 
 {{< table >}}
-| | |
+| Member | Description |
 |---|---|
 | **PlayPress()** | Plays a random press variation at full pressure. |
 | **PlayPress(float pressure)** | Plays a random press variation. `pressure` (0..1) is how hard the control was pressed. Presses that come quickly after the previous one play softer. |
-| **PlayRelease()** | Plays a random release variation once the **Return time** has passed. |
+| **PlayRelease()** | Plays a random release variation once **Return time** has passed. |
+| **PlayHover()** | Plays a random clip from **HoverData** at `Volume * 0.7`. |
+| **PlayToggle(bool isOn)** | Calls `PlayPress()` when `true` or `PlayRelease()` when `false`. |
+| **PlayClipAt(bool isRelease, int index, float clipVolume = 1f)** | Plays a specific press or release clip variation by array index without mutating the preset. |
+| **Data / HoverData** | Gets or sets the assigned `ClickData` assets. |
+| **Volume** | Gets or sets the per-component volume multiplier (0..1). |
+| **OverridePitchRandomness / PitchRandomnessOverride** | Overrides the preset's pitch randomness at runtime without modifying the asset. |
+| **LastPressIndex / LastReleaseIndex** | Array index of the last played press or release clip, or `-1`. |
+| **HasPendingRelease** | `true` while a delayed release sound is scheduled. |
+| **PressPlayed / ReleasePlayed** | Events raised with `(int index, AudioClip clip)` whenever a variation plays. |
+| **ClickUIToolkit.TargetName / Rebind()** | Changes the target element name and re-registers callbacks (for example after swapping UXML). |
+| **ClickInput.Action / Rebind()** | Changes the `InputActionReference` and re-subscribes safely. |
 {{< /table >}}
 
 #### Click Data
 
-Each preset is a `ClickData` asset (**Create → Fronkon Games → Audio FX → Click Data**). You can create your own with your recordings.
+Each preset is a `ClickData` asset (**Create → Fronkon Games → Audio → Real Clicks → Click Data**). You can create your own with your recordings.
+
+{{< image src="real-clicks/ClickData.png" wrapper="col-6 mx-auto">}}
 
 {{< table >}}
 | | |
@@ -1995,7 +2054,7 @@ Each preset is a `ClickData` asset (**Create → Fronkon Games → Audio FX → 
 | **Release pitch randomness** [0-1] | Maximum linear pitch deviation of the release. Default: 0.1. |
 {{< /table >}}
 
-The clips keep the original recordings: PCM, _Decompress On Load_, preloaded, stereo and at their original sample rate, without resampling, fades or silence padding. The tonal toggle presets use no pitch randomness to preserve their pitch contours.
+All 990 shipped `.wav` clips are loudness-matched to a common target (**-29.9 dBFS RMS** median, with true-peak protection where needed) and imported as **Mono**, **ADPCM**, **Decompress On Load** and **preloaded** for minimal memory usage and instant playback. Tonal toggle presets use `0` pitch randomness to preserve their pitch contours.
 
 ```text
 Presets/<Category>/<sound-name>.asset
@@ -2005,7 +2064,17 @@ Data/<Category>/Clips/<sound-name>/<sound-name>-release-01.wav
 
 #### Voices
 
-All the components share one pool of **16** AudioSources. Sources are created once and reused, so playback does not allocate. When all the voices are busy, the oldest one is stolen.
+`ClickVoices` is a public static pool of **16** `AudioSource` voices shared by every click component. Voices are created once on individual child GameObjects and reused, so steady-state playback does not allocate and 3D voices keep independent world positions. When all voices are busy, the oldest one is stolen.
+
+{{< table >}}
+| Member | Description |
+|---|---|
+| **ClickVoices.OutputMixerGroup** | Optional `AudioMixerGroup` assigned to all click voices. |
+| **ClickVoices.MasterVolume** | Global volume multiplier applied to every click voice (default: `1`). |
+| **ClickVoices.IgnoreListenerPause** | When `true` (default), UI clicks keep playing while `AudioListener.pause` is `true` (for pause menus). |
+| **ClickVoices.Play(clip, volume, pitch)** | Plays a one-shot 2D clip through the shared pool. |
+| **ClickVoices.Play(clip, volume, pitch, worldPosition, spatialBlend)** | Plays a clip at an independent 3D world position through the shared pool. |
+{{< /table >}}
 
 #### Presets {#click-presets}
 
@@ -2129,7 +2198,7 @@ All the components share one pool of **16** AudioSources. Sources are created on
 {{< /table >}}
 #### Credits
 
-The sounds come from these wonderful open source projects:
+The sounds used are modifications from these wonderful open source projects:
 
 * [Button Sounds](https://github.com/joshwcomeau/button-sounds) by Josh Comeau (MIT).
 * [Mechvibes](https://github.com/hainguyents13/mechvibes) by Hải Nguyễn (MIT), presets `mechvibes-*`.
@@ -2139,7 +2208,7 @@ The sounds come from these wonderful open source projects:
 * [daktilo](https://github.com/orhun/daktilo) (MIT or Apache-2.0), preset `daktilo-*`.
 
 You can find the licenses in the file `Third Party Notices.md` included with the asset.
--->
+
 #
 ---
 ## F.A.Q.
@@ -2169,6 +2238,14 @@ The release sound plays when the button **returns** (**Return time**). If you pr
 ##### _Do I need the Input System?_
 
 **No.** It is only needed for `ClickInput` and for gamepad haptics. Everything else works with uGUI and UI Toolkit.
+
+##### _Can I route Real Clicks through an Audio Mixer or keep them audible while paused?_
+
+**Yes.** Use `ClickVoices.OutputMixerGroup` to assign a mixer group, `ClickVoices.MasterVolume` for global level control, and `ClickVoices.IgnoreListenerPause` (enabled by default) so pause-menu buttons keep sounding when `AudioListener.pause = true`.
+
+##### _Does Real Clicks work on WebGL and mobile?_
+
+**Yes.** Real Clicks uses standard `AudioSource` playback with no Burst or `OnAudioFilterRead` dependency, so it works on every platform supported by Unity.
 
 ---
 ## Support

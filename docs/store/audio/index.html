@@ -458,6 +458,11 @@
         <li></li>
       </ul>
     </li>
+    <li><a href="#real-clicks">🖱️ Real Clicks</a>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
   </ul>
 
   <ul>
@@ -547,11 +552,7 @@
 <p>It consists of the following assets:</p>
 <ul>
 <li><a href="/store/audio/#effects">🎛️ Effects</a>, 73 real-time audio effects for AudioSources and the AudioListener, with 347 presets.</li>
-</ul>
-<!--
-* [🖱️ Real Clicks](#real-clicks), 84 multi-sampled click sounds of keyboards, mice, gamepads, toggles and more.
--->
-<ul>
+<li><a href="/store/audio/#real-clicks">🖱️ Real Clicks</a>, 84 multi-sampled click sounds of keyboards, mice, gamepads, toggles and more.</li>
 <li><em>and more to come&hellip;</em></li>
 </ul>
 
@@ -13171,44 +13172,78 @@
 <li>Pitch correction, spectral denoise and a linear-phase EQ.</li>
 <li>No host tempo: the Trance Gate starts its pattern when it is enabled or reset (call <code>ResetState()</code> to re-align it).</li>
 </ul>
-<!--
----
-## 🖱️ Real Clicks {#real-clicks}
-<div align="right"></div><br><br>
+<hr />
+
+<h2 id="real-clicks" class="heading">🖱️ Real Clicks <a href="#real-clicks" aria-labelledby="real-clicks">
 
 
-'**Audio: Real Clicks**' is a collection of **84 multi-sampled click sounds** recorded from real devices: keyboards, mice, gamepads, toggles and other curious objects. Add a component to your button and it will sound like a real one.
 
-* **990 clips.** Every preset has several **press** and **release** variations, so repeated clicks never sound the same.
-* **5 categories.** Keyboard (41), Mouse (9), Gamepad (12), Toggle (8) and Misc (14).
-* **Every UI system.** uGUI, UI Toolkit and the **Input System**, for keys and buttons outside the UI.
-* **Pressure and bursts.** Soft presses play softer, and fast bursts of clicks do not get loud.
-* **Real return time.** The release sound plays when the key returns, like a physical one.
-* **Haptics.** Gamepad rumble (and vibration on mobile) in the same frame as the press sound.
-* **No allocations.** A shared pool of 16 voices for all the components.
-* **Unified loudness.** All the presets are level-matched, so you can mix them without touching the volume.
 
-#### Requisites
 
-To ensure optimal performance and compatibility, your project must meet the following requirements:
 
-* **Unity:** 6000.3 or higher.
-* **uGUI** 2.0.0 (`com.unity.ugui`). The package pulls this in as a dependency.
-* **Input System** (optional). Only needed for `ClickInput` and gamepad haptics.
 
-#### Installation Guide
 
-1. Import **Audio: Real Clicks**. No additional setup is required.
-2. Add the component for your UI system to the control:
-   * **ClickCanvas** to a uGUI Button, Toggle or any other `Selectable`.
-   * **ClickLegacy** to a uGUI Button, Toggle, Slider, Dropdown, Scrollbar or InputField.
-   * **ClickUIToolkit** to the GameObject with the `UIDocument`.
-   * **ClickInput** to any GameObject, and assign it an Input System action.
-3. Select the sound **Type** and **Device** in the inspector.
-4. Press Play and click!
 
-#### Components
+    
 
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h2>
+<div class="youtube-embedded" class="ytp-cued-thumbnail-overlay-image">
+  <iframe src="https://www.youtube-nocookie.com/embed/XvD4vDzZTGQ?origin=https%3a%2f%2ffronkongames.github.io%2f" allowfullscreen title="YouTube Video">
+  </iframe>
+</div><div align="left">
+<i><small>assets used in video and demo are not included</small></i><br>
+</div><div align="right">
+
+
+
+
+
+
+
+
+
+    
+
+    <a aria-label="STORE"
+        href="https://assetstore.unity.com/packages/audio/sound-fx/audio-real-clicks-450990?aid=1101l9zFC&amp;utm_source=aff" target="_blank" rel="noopener noreferrer" class="btn btn-success  position-relative  "
+        role="button"
+        >
+        <div class="d-flex justify-content-center">
+            <div class="my-auto">STORE&nbsp;
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-up-right-from-square fa-2xs"></i> --><svg class="svg-inline--fa fas fa-up-right-from-square fa-2xs" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 512 512"><path d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V32c0-17.7-14.3-32-32-32H352zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/></svg>
+
+    &nbsp;
+</div><div class="align-self-center order-first pe-1">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fab fa-unity "></i> --><svg class="svg-inline--fa fab fa-unity " fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 448 512"><path d="M243.583 91.6027L323.695 138.384C326.575 140.026 326.68 144.583 323.695 146.225L228.503 201.854C225.623 203.55 222.22 203.444 219.549 201.854L124.357 146.225C121.425 144.636 121.373 139.973 124.357 138.384L204.417 91.6027V0L0 119.417V358.252L78.3843 312.477V218.914C78.3319 215.576 82.2066 213.192 85.0865 214.993L180.279 270.622C183.159 272.318 184.782 275.338 184.782 278.464V389.669C184.834 393.007 180.959 395.391 178.079 393.589L97.9673 346.808L19.583 392.583L224 512L428.417 392.583L350.033 346.808L269.921 393.589C267.093 395.338 263.114 393.06 263.218 389.669V278.464C263.218 275.126 265.051 272.159 267.721 270.622L362.914 214.993C365.741 213.245 369.72 215.47 369.616 218.914V312.477L448 358.252V119.417L243.583 0V91.6027Z"/></svg>
+
+    
+</div>
+        </div></a>&nbsp;
 
 
 
@@ -13221,43 +13256,477 @@ To ensure optimal performance and compatibility, your project must meet the foll
 
     
 
+    <a aria-label="DEMO"
+        href="https://fronkongames.github.io/demos-audio/real-clicks/" class="btn btn-success  position-relative  "
+        role="button"
+        >
+        <div class="d-flex justify-content-center">
+            <div class="my-auto">DEMO</div><div class="align-self-center order-first pe-1">
+
+
+
+
+
+
+
 
 
     
-        <div class="table-responsive">
-        <table class="table ">
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>ClickCanvas</strong></td>
-<td>Requires a <code>Selectable</code> on the same GameObject. Pointer down plays the press and pointer up plays the release. Keyboard / gamepad <strong>Submit</strong> plays both.</td>
-</tr>
-<tr>
-<td><strong>ClickLegacy</strong></td>
-<td>Like <strong>ClickCanvas</strong>, but it only plays while the control is <strong>interactable</strong>.</td>
-</tr>
-<tr>
-<td><strong>ClickUIToolkit</strong></td>
-<td>Requires a <code>UIDocument</code>. With no <strong>Target Name</strong> it handles pointer and navigation events from every focusable control in the document. Set <strong>Target Name</strong> to restrict it to a named element or its descendants.</td>
-</tr>
-<tr>
-<td><strong>ClickInput</strong></td>
-<td>Plays from an Input System action: its start plays the press and its cancel plays the release. The press pressure is read from the action, so a lightly pressed analog trigger plays softer. Only compiled when the Input System is active (<code>ENABLE_INPUT_SYSTEM</code>).</td>
-</tr>
-</tbody>
-</table>
 
-        </div>
+    <!-- <i class="fas fa-gamepad "></i> --><svg class="svg-inline--fa fas fa-gamepad " fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M192 64C86 64 0 150 0 256S86 448 192 448H448c106 0 192-86 192-192s-86-192-192-192H192zM496 168a40 40 0 1 1 0 80 40 40 0 1 1 0-80zM392 304a40 40 0 1 1 80 0 40 40 0 1 1 -80 0zM168 200c0-13.3 10.7-24 24-24s24 10.7 24 24v32h32c13.3 0 24 10.7 24 24s-10.7 24-24 24H216v32c0 13.3-10.7 24-24 24s-24-10.7-24-24V280H136c-13.3 0-24-10.7-24-24s10.7-24 24-24h32V200z"/></svg>
+
+    
+</div>
+        </div></a>&nbsp;
+</div><br><br>
+
+<p>&lsquo;<strong>Audio: Real Clicks</strong>&rsquo; is a collection of <strong>84 multi-sampled click sounds</strong> recorded from real devices: keyboards, mice, gamepads, toggles and other curious objects. Add a component to your button and it will sound like a real one.</p>
+<ul>
+<li><strong>990 clips.</strong> Every preset has several <strong>press</strong> and <strong>release</strong> variations, so repeated clicks never sound the same.</li>
+<li><strong>5 categories.</strong> Keyboard (41), Mouse (9), Gamepad (12), Toggle (8) and Misc (14).</li>
+<li><strong>Every UI system.</strong> uGUI, UI Toolkit and the <strong>Input System</strong>, for keys and buttons outside the UI.</li>
+<li><strong>Volume, hover, pressure and bursts.</strong> Per-component volume multiplier, automatic hover playback, soft presses playing softer, and fast bursts attenuated so rapid clicks never get harsh.</li>
+<li><strong>Real return time.</strong> The release sound plays when the key returns, like a physical one.</li>
+<li><strong>Haptics.</strong> Gamepad rumble (and vibration on mobile) in the same frame as the press sound.</li>
+<li><strong>No allocations.</strong> A public shared pool (<code>ClickVoices</code>) of 16 voices with mixer routing, pause-menu playback and independent 3D transforms.</li>
+<li><strong>Unified loudness.</strong> All presets are level-matched (-29.9 dBFS RMS median) with true-peak protection, so you can mix them without touching the volume.</li>
+</ul>
+
+<h4 id="requisites-1" class="heading">Requisites <a href="#requisites-1" aria-labelledby="requisites-1">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p>To ensure optimal performance and compatibility, your project must meet the following requirements:</p>
+<ul>
+<li><strong>Unity:</strong> 6000.3 or higher.</li>
+<li><strong>uGUI</strong> 2.0.0 (<code>com.unity.ugui</code>). The package pulls this in as a dependency.</li>
+<li><strong>Input System</strong> (optional). Only needed for <code>ClickInput</code> and gamepad haptics.</li>
+<li><strong>Platforms:</strong> all platforms supported by Unity, including <strong>WebGL</strong> and <strong>mobile</strong>.</li>
+</ul>
+
+<h4 id="installation-guide-1" class="heading">Installation Guide <a href="#installation-guide-1" aria-labelledby="installation-guide-1">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<ol>
+<li>Import <strong>Audio: Real Clicks</strong>. No additional setup is required.</li>
+<li>Select a GameObject and add the component from <strong>Add Component → Fronkon Games → Audio → Real Clicks → <em>component</em></strong>:
+<ul>
+<li><strong>ClickCanvas</strong> on a uGUI Button, Toggle or any other <code>Selectable</code>.</li>
+<li><strong>ClickLegacy</strong> on a uGUI Button, Toggle, Slider, Dropdown, Scrollbar or InputField.</li>
+<li><strong>ClickUIToolkit</strong> on the GameObject with the <code>UIDocument</code>.</li>
+<li><strong>ClickInput</strong> on any GameObject, and assign it an Input System action.</li>
+</ul>
+</li>
+<li>Select the sound <strong>Type</strong> and <strong>Device</strong> in the inspector (or assign a custom <strong>Preset Data</strong> asset), and audition it right away with <strong>Preview Press</strong> / <strong>Preview Release</strong>.</li>
+<li>Press Play and click!</li>
+</ol>
+
+<h4 id="components" class="heading">Components <a href="#components" aria-labelledby="components">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+
+<h5 id="clickcanvas" class="heading">ClickCanvas <a href="#clickcanvas" aria-labelledby="clickcanvas">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p>Requires a <code>Selectable</code> on the same GameObject. Pointer down plays the press, pointer up plays the release, pointer enter plays the optional <strong>Hover data</strong>, and keyboard / gamepad <strong>Submit</strong> plays both press and release — all gated on <code>IsInteractable()</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
     
 
 
-All of them share these settings:
 
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-6 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/ClickCanvas-2800x2853.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/ClickCanvas-576x587.webp 576w, /store/audio/real-clicks/ClickCanvas-768x782.webp 768w, /store/audio/real-clicks/ClickCanvas-992x1011.webp 992w, /store/audio/real-clicks/ClickCanvas-1200x1223.webp 1200w, /store/audio/real-clicks/ClickCanvas-1400x1426.webp 1400w, /store/audio/real-clicks/ClickCanvas-2800x2853.webp 2800w" sizes="100vw"
+            height="2853"
+            width="2800"
+            >
+</div><br>
+
+<h5 id="clicklegacy" class="heading">ClickLegacy <a href="#clicklegacy" aria-labelledby="clicklegacy">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p>Backwards-compatible alias that inherits directly from <strong>ClickCanvas</strong> (identical press, release, hover and interactable handling).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+
+
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-6 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/ClickLegacy-2800x2853.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/ClickLegacy-576x587.webp 576w, /store/audio/real-clicks/ClickLegacy-768x782.webp 768w, /store/audio/real-clicks/ClickLegacy-992x1011.webp 992w, /store/audio/real-clicks/ClickLegacy-1200x1223.webp 1200w, /store/audio/real-clicks/ClickLegacy-1400x1426.webp 1400w, /store/audio/real-clicks/ClickLegacy-2800x2853.webp 2800w" sizes="100vw"
+            height="2853"
+            width="2800"
+            >
+</div><br>
+
+<h5 id="clickuitoolkit" class="heading">ClickUIToolkit <a href="#clickuitoolkit" aria-labelledby="clickuitoolkit">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p>Requires a <code>UIDocument</code>. With no <strong>Target Name</strong> it handles pointer down/up (including <code>Button</code> pointer capture), optional hover on pointer enter, and navigation submit from every enabled focusable control in the document. Set <strong>Target Name</strong> to restrict handling to a named element or its descendants.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+
+
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-6 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/ClickUIToolkit-2800x3086.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/ClickUIToolkit-576x635.webp 576w, /store/audio/real-clicks/ClickUIToolkit-768x846.webp 768w, /store/audio/real-clicks/ClickUIToolkit-992x1093.webp 992w, /store/audio/real-clicks/ClickUIToolkit-1200x1323.webp 1200w, /store/audio/real-clicks/ClickUIToolkit-1400x1543.webp 1400w, /store/audio/real-clicks/ClickUIToolkit-2800x3086.webp 2800w" sizes="100vw"
+            height="3086"
+            width="2800"
+            >
+</div><br>
+
+<h5 id="clickinput" class="heading">ClickInput <a href="#clickinput" aria-labelledby="clickinput">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p>Plays from an <code>InputActionReference</code>: its start plays the press and its cancel plays the release. The press pressure is evaluated from the triggering control magnitude, so a lightly pressed analog trigger plays softer. Compiled only when the Input System is active (<code>ENABLE_INPUT_SYSTEM</code>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+
+
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-6 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/ClickInput-2800x3086.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/ClickInput-576x635.webp 576w, /store/audio/real-clicks/ClickInput-768x846.webp 768w, /store/audio/real-clicks/ClickInput-992x1093.webp 992w, /store/audio/real-clicks/ClickInput-1200x1323.webp 1200w, /store/audio/real-clicks/ClickInput-1400x1543.webp 1400w, /store/audio/real-clicks/ClickInput-2800x3086.webp 2800w" sizes="100vw"
+            height="3086"
+            width="2800"
+            >
+</div><br>
+<p>All of them share these settings:</p>
 
 
 
@@ -13291,6 +13760,14 @@ All of them share these settings:
 <td>The preset of that category (see <a href="/store/audio/#click-presets">presets</a>).</td>
 </tr>
 <tr>
+<td><strong>Preset Data</strong></td>
+<td>Direct <code>ClickData</code> asset reference. Kept in sync with <strong>Type</strong> / <strong>Device</strong>, or assign your own custom asset.</td>
+</tr>
+<tr>
+<td><strong>Volume</strong> [0-1]</td>
+<td>Volume multiplier for this component. Default: 1.</td>
+</tr>
+<tr>
 <td><strong>Return time</strong></td>
 <td>Seconds the button takes to return after the release. The release sound plays when it returns; a new press before that skips it. 0 = play immediately. Default: 0.15.</td>
 </tr>
@@ -13305,6 +13782,14 @@ All of them share these settings:
 <tr>
 <td><strong>Burst attenuation</strong> [0-1]</td>
 <td>Maximum volume reduction applied to presses inside the burst window. Default: 0.4.</td>
+</tr>
+<tr>
+<td><strong>Avoid repeat last</strong></td>
+<td>Avoids playing the exact same clip variation twice in a row when multiple clips exist. Default: on.</td>
+</tr>
+<tr>
+<td><strong>Hover data</strong></td>
+<td>Optional <code>ClickData</code> preset played automatically on pointer enter (at 70% of the component&rsquo;s <strong>Volume</strong>).</td>
 </tr>
 <tr>
 <td><strong>Haptics</strong></td>
@@ -13324,24 +13809,159 @@ All of them share these settings:
         </div>
     
 
-
-#### API
-
-Namespace: `FronkonGames.AudioFX.RealClicks`.
-
-The components play automatically, but you can also play the sounds from your own event handlers:
-
-```csharp
-using FronkonGames.AudioFX.RealClicks;
-
-ClickCanvas click = GetComponent<ClickCanvas>();
-
-click.PlayPress();      // Full pressure.
-click.PlayPress(0.3f);  // Soft press (0..1).
-click.PlayRelease();    // Plays after the return time.
-```
+<p><code>ClickInput</code> also includes <strong>Manage Action Lifetime</strong> (default: off), which automatically enables its <code>InputActionReference</code> if it was disabled and disables it again in <code>OnDisable</code>.</p>
 
 
+
+
+
+
+
+
+
+
+
+<div class="d-flex alert alert-info " role="alert">
+        
+        <div class="flex-grow-1 my-auto">
+            The <strong>Preview Press</strong> and <strong>Preview Release</strong> buttons in the inspector (and on <code>ClickData</code> assets) automatically disable when a slot has no clips and fall back to Unity&rsquo;s internal <code>AudioUtil</code> preview, so auditioning works even when the open scene has no <code>AudioListener</code>.
+        </div>
+    </div>
+
+<h4 id="demo" class="heading">Demo <a href="#demo" aria-labelledby="demo">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p>Open <code>Demo/RealClicksDemo.unity</code> and press Play to explore the full library in an interactive UI Toolkit playground:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+
+
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-10 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/RealClicksDemo-2800x1575.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/RealClicksDemo-576x324.webp 576w, /store/audio/real-clicks/RealClicksDemo-768x432.webp 768w, /store/audio/real-clicks/RealClicksDemo-992x558.webp 992w, /store/audio/real-clicks/RealClicksDemo-1200x675.webp 1200w, /store/audio/real-clicks/RealClicksDemo-1400x788.webp 1400w, /store/audio/real-clicks/RealClicksDemo-2800x1575.webp 2800w" sizes="100vw"
+            height="1575"
+            width="2800"
+            >
+</div><br>
+<ul>
+<li>Browse all <strong>84 presets</strong> with <strong>↑ / ↓</strong> arrows, <strong>A–Z / Z–A</strong> sorting and <strong>5 category filter toggles</strong> (<code>Keyboard</code>, <code>Mouse</code>, <code>Gamepad</code>, <code>Toggle</code>, <code>Misc</code>).</li>
+<li>Inspect each sound&rsquo;s title, description, <strong>Category → Device</strong> enum name (ready to select in the inspector) and clip counts inside <strong>About This Sound</strong>.</li>
+<li>Click the central <strong>Press me!</strong> button (or press <code>Space</code> / <code>Enter</code>) and watch the played variation light up across the <strong>8-pad Press &amp; Release</strong> grids. Click any numbered pad to audition that exact clip.</li>
+<li>Tweak <strong>Random Pitch</strong> (<code>0.0 – 0.5</code>) live without modifying preset assets, and toggle <strong>Lofi</strong> to hear the clicks through a lightweight retro filter (sample-rate hold, low-pass and soft saturation).</li>
+</ul>
+
+<h4 id="api" class="heading">API <a href="#api" aria-labelledby="api">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p>Namespace: <code>FronkonGames.Audio.RealClicks</code>.</p>
+<p>The components play automatically, but you can also drive playback, subscribe to variation events, or configure global mixer routing from your scripts:</p>
+<div class="mb-3 syntax-highlight"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">FronkonGames.Audio.RealClicks</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// Global routing and pause-menu playback.</span>
+</span></span><span class="line"><span class="cl"><span class="n">ClickVoices</span><span class="p">.</span><span class="n">OutputMixerGroup</span> <span class="p">=</span> <span class="n">uiMixerGroup</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="n">ClickVoices</span><span class="p">.</span><span class="n">MasterVolume</span> <span class="p">=</span> <span class="m">0.85f</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="n">ClickVoices</span><span class="p">.</span><span class="n">IgnoreListenerPause</span> <span class="p">=</span> <span class="kc">true</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// Per-component control and events.</span>
+</span></span><span class="line"><span class="cl"><span class="n">ClickCanvas</span> <span class="n">click</span> <span class="p">=</span> <span class="n">GetComponent</span><span class="p">&lt;</span><span class="n">ClickCanvas</span><span class="p">&gt;();</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">Volume</span> <span class="p">=</span> <span class="m">0.9f</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PressPlayed</span> <span class="p">+=</span> <span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="n">clip</span><span class="p">)</span> <span class="p">=&gt;</span> <span class="n">Debug</span><span class="p">.</span><span class="n">Log</span><span class="p">(</span><span class="s">$&#34;Press #{index}: {clip.name}&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">ReleasePlayed</span> <span class="p">+=</span> <span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="n">clip</span><span class="p">)</span> <span class="p">=&gt;</span> <span class="n">Debug</span><span class="p">.</span><span class="n">Log</span><span class="p">(</span><span class="s">$&#34;Release #{index}: {clip.name}&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayPress</span><span class="p">();</span>               <span class="c1">// Full pressure.</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayPress</span><span class="p">(</span><span class="m">0.3f</span><span class="p">);</span>           <span class="c1">// Soft press (0..1).</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayRelease</span><span class="p">();</span>             <span class="c1">// Plays after Return time.</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayHover</span><span class="p">();</span>               <span class="c1">// Plays HoverData if assigned.</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayToggle</span><span class="p">(</span><span class="n">isOn</span><span class="p">);</span>          <span class="c1">// Press for on, release for off.</span>
+</span></span><span class="line"><span class="cl"><span class="n">click</span><span class="p">.</span><span class="n">PlayClipAt</span><span class="p">(</span><span class="kc">false</span><span class="p">,</span> <span class="m">2</span><span class="p">);</span>      <span class="c1">// Plays press clip at index 2.</span></span></span></code></pre></div></div>
 
 
 
@@ -13360,8 +13980,8 @@ click.PlayRelease();    // Plays after the return time.
         <table class="table ">
 <thead>
 <tr>
-<th></th>
-<th></th>
+<th>Member</th>
+<th>Description</th>
 </tr>
 </thead>
 <tbody>
@@ -13375,7 +13995,51 @@ click.PlayRelease();    // Plays after the return time.
 </tr>
 <tr>
 <td><strong>PlayRelease()</strong></td>
-<td>Plays a random release variation once the <strong>Return time</strong> has passed.</td>
+<td>Plays a random release variation once <strong>Return time</strong> has passed.</td>
+</tr>
+<tr>
+<td><strong>PlayHover()</strong></td>
+<td>Plays a random clip from <strong>HoverData</strong> at <code>Volume * 0.7</code>.</td>
+</tr>
+<tr>
+<td><strong>PlayToggle(bool isOn)</strong></td>
+<td>Calls <code>PlayPress()</code> when <code>true</code> or <code>PlayRelease()</code> when <code>false</code>.</td>
+</tr>
+<tr>
+<td><strong>PlayClipAt(bool isRelease, int index, float clipVolume = 1f)</strong></td>
+<td>Plays a specific press or release clip variation by array index without mutating the preset.</td>
+</tr>
+<tr>
+<td><strong>Data / HoverData</strong></td>
+<td>Gets or sets the assigned <code>ClickData</code> assets.</td>
+</tr>
+<tr>
+<td><strong>Volume</strong></td>
+<td>Gets or sets the per-component volume multiplier (0..1).</td>
+</tr>
+<tr>
+<td><strong>OverridePitchRandomness / PitchRandomnessOverride</strong></td>
+<td>Overrides the preset&rsquo;s pitch randomness at runtime without modifying the asset.</td>
+</tr>
+<tr>
+<td><strong>LastPressIndex / LastReleaseIndex</strong></td>
+<td>Array index of the last played press or release clip, or <code>-1</code>.</td>
+</tr>
+<tr>
+<td><strong>HasPendingRelease</strong></td>
+<td><code>true</code> while a delayed release sound is scheduled.</td>
+</tr>
+<tr>
+<td><strong>PressPlayed / ReleasePlayed</strong></td>
+<td>Events raised with <code>(int index, AudioClip clip)</code> whenever a variation plays.</td>
+</tr>
+<tr>
+<td><strong>ClickUIToolkit.TargetName / Rebind()</strong></td>
+<td>Changes the target element name and re-registers callbacks (for example after swapping UXML).</td>
+</tr>
+<tr>
+<td><strong>ClickInput.Action / Rebind()</strong></td>
+<td>Changes the <code>InputActionReference</code> and re-subscribes safely.</td>
 </tr>
 </tbody>
 </table>
@@ -13384,10 +14048,96 @@ click.PlayRelease();    // Plays after the return time.
     
 
 
-#### Click Data
+<h4 id="click-data" class="heading">Click Data <a href="#click-data" aria-labelledby="click-data">
 
-Each preset is a `ClickData` asset (**Create → Fronkon Games → Audio FX → Click Data**). You can create your own with your recordings.
 
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p>Each preset is a <code>ClickData</code> asset (<strong>Create → Fronkon Games → Audio → Real Clicks → Click Data</strong>). You can create your own with your recordings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+        
+        
+            
+        
+    
+
+
+
+
+
+    
+        
+        
+    
+
+    
+    
+
+
+
+
+
+    
+        
+        
+    
+
+
+
+
+
+
+<div class="col-6 mx-auto"><img class="img-fluid "
+            src="/store/audio/real-clicks/ClickData-2800x2234.jpg"
+            
+            
+            srcset="/store/audio/real-clicks/ClickData-576x460.webp 576w, /store/audio/real-clicks/ClickData-768x613.webp 768w, /store/audio/real-clicks/ClickData-992x792.webp 992w, /store/audio/real-clicks/ClickData-1200x958.webp 1200w, /store/audio/real-clicks/ClickData-1400x1117.webp 1400w, /store/audio/real-clicks/ClickData-2800x2234.webp 2800w" sizes="100vw"
+            height="2234"
+            width="2800"
+            >
+</div><br>
 
 
 
@@ -13446,23 +14196,111 @@ Each preset is a `ClickData` asset (**Create → Fronkon Games → Audio FX → 
         </div>
     
 
+<p>All 990 shipped <code>.wav</code> clips are loudness-matched to a common target (<strong>-29.9 dBFS RMS</strong> median, with true-peak protection where needed) and imported as <strong>Mono</strong>, <strong>ADPCM</strong>, <strong>Decompress On Load</strong> and <strong>preloaded</strong> for minimal memory usage and instant playback. Tonal toggle presets use <code>0</code> pitch randomness to preserve their pitch contours.</p>
+<div class="mb-3 syntax-highlight"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">Presets/&lt;Category&gt;/&lt;sound-name&gt;.asset
+</span></span><span class="line"><span class="cl">Data/&lt;Category&gt;/Clips/&lt;sound-name&gt;/&lt;sound-name&gt;-press-01.wav
+</span></span><span class="line"><span class="cl">Data/&lt;Category&gt;/Clips/&lt;sound-name&gt;/&lt;sound-name&gt;-release-01.wav</span></span></code></pre></div></div>
+<h4 id="voices" class="heading">Voices <a href="#voices" aria-labelledby="voices">
 
-The clips keep the original recordings: PCM, _Decompress On Load_, preloaded, stereo and at their original sample rate, without resampling, fades or silence padding. The tonal toggle presets use no pitch randomness to preserve their pitch contours.
 
-```text
-Presets/<Category>/<sound-name>.asset
-Data/<Category>/Clips/<sound-name>/<sound-name>-press-01.wav
-Data/<Category>/Clips/<sound-name>/<sound-name>-release-01.wav
-```
 
-#### Voices
 
-All the components share one pool of **16** AudioSources. Sources are created once and reused, so playback does not allocate. When all the voices are busy, the oldest one is stolen.
 
-#### Presets {#click-presets}
 
-##### Keyboard (41)
 
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p><code>ClickVoices</code> is a public static pool of <strong>16</strong> <code>AudioSource</code> voices shared by every click component. Voices are created once on individual child GameObjects and reused, so steady-state playback does not allocate and 3D voices keep independent world positions. When all voices are busy, the oldest one is stolen.</p>
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    
+        <div class="table-responsive">
+        <table class="table ">
+<thead>
+<tr>
+<th>Member</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ClickVoices.OutputMixerGroup</strong></td>
+<td>Optional <code>AudioMixerGroup</code> assigned to all click voices.</td>
+</tr>
+<tr>
+<td><strong>ClickVoices.MasterVolume</strong></td>
+<td>Global volume multiplier applied to every click voice (default: <code>1</code>).</td>
+</tr>
+<tr>
+<td><strong>ClickVoices.IgnoreListenerPause</strong></td>
+<td>When <code>true</code> (default), UI clicks keep playing while <code>AudioListener.pause</code> is <code>true</code> (for pause menus).</td>
+</tr>
+<tr>
+<td><strong>ClickVoices.Play(clip, volume, pitch)</strong></td>
+<td>Plays a one-shot 2D clip through the shared pool.</td>
+</tr>
+<tr>
+<td><strong>ClickVoices.Play(clip, volume, pitch, worldPosition, spatialBlend)</strong></td>
+<td>Plays a clip at an independent 3D world position through the shared pool.</td>
+</tr>
+</tbody>
+</table>
+
+        </div>
+    
+
+
+<h4 id="click-presets" class="heading">Presets <a href="#click-presets" aria-labelledby="click-presets">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+
+<h5 id="keyboard-41" class="heading">Keyboard (41) <a href="#keyboard-41" aria-labelledby="keyboard-41">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
 
 
 
@@ -13700,8 +14538,22 @@ All the components share one pool of **16** AudioSources. Sources are created on
     
 
 
-##### Mouse (9)
+<h5 id="mouse-9" class="heading">Mouse (9) <a href="#mouse-9" aria-labelledby="mouse-9">
 
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
 
 
 
@@ -13779,8 +14631,22 @@ All the components share one pool of **16** AudioSources. Sources are created on
     
 
 
-##### Gamepad (12)
+<h5 id="gamepad-12" class="heading">Gamepad (12) <a href="#gamepad-12" aria-labelledby="gamepad-12">
 
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
 
 
 
@@ -13873,8 +14739,22 @@ All the components share one pool of **16** AudioSources. Sources are created on
     
 
 
-##### Toggle (8)
+<h5 id="toggle-8" class="heading">Toggle (8) <a href="#toggle-8" aria-labelledby="toggle-8">
 
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
 
 
 
@@ -13947,8 +14827,22 @@ All the components share one pool of **16** AudioSources. Sources are created on
     
 
 
-##### Misc (14)
+<h5 id="misc-14" class="heading">Misc (14) <a href="#misc-14" aria-labelledby="misc-14">
 
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
 
 
 
@@ -14050,19 +14944,33 @@ All the components share one pool of **16** AudioSources. Sources are created on
         </div>
     
 
-#### Credits
 
-The sounds come from these wonderful open source projects:
+<h4 id="credits" class="heading">Credits <a href="#credits" aria-labelledby="credits">
 
-* [Button Sounds](https://github.com/joshwcomeau/button-sounds) by Josh Comeau (MIT).
-* [Mechvibes](https://github.com/hainguyents13/mechvibes) by Hải Nguyễn (MIT), presets `mechvibes-*`.
-* [keyboardsounds](https://github.com/nathan-fiscaletti/keyboardsounds) (GPL-3.0), presets `keyboardsounds-*`.
-* [keyBeats](https://github.com/YugBhanushali/keyBeats) (MIT), presets `keybeats-*`.
-* [Bucklespring](https://github.com/zevv/bucklespring) (GPL-2.0), preset `bucklespring-*`.
-* [daktilo](https://github.com/orhun/daktilo) (MIT or Apache-2.0), preset `daktilo-*`.
 
-You can find the licenses in the file `Third Party Notices.md` included with the asset.
--->
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h4>
+<p>The sounds used are modifications from these wonderful open source projects:</p>
+<ul>
+<li><a href="https://github.com/joshwcomeau/button-sounds">Button Sounds</a> by Josh Comeau (MIT).</li>
+<li><a href="https://github.com/hainguyents13/mechvibes">Mechvibes</a> by Hải Nguyễn (MIT), presets <code>mechvibes-*</code>.</li>
+<li><a href="https://github.com/nathan-fiscaletti/keyboardsounds">keyboardsounds</a> (GPL-3.0), presets <code>keyboardsounds-*</code>.</li>
+<li><a href="https://github.com/YugBhanushali/keyBeats">keyBeats</a> (MIT), presets <code>keybeats-*</code>.</li>
+<li><a href="https://github.com/zevv/bucklespring">Bucklespring</a> (GPL-2.0), preset <code>bucklespring-*</code>.</li>
+<li><a href="https://github.com/orhun/daktilo">daktilo</a> (MIT or Apache-2.0), preset <code>daktilo-*</code>.</li>
+</ul>
+<p>You can find the licenses in the file <code>Third Party Notices.md</code> included with the asset.</p>
 
 <h1 id="heading-1" class="heading"> <a href="#heading-1" aria-labelledby="heading-1">
 
@@ -14207,6 +15115,42 @@ You can find the licenses in the file `Third Party Notices.md` included with the
     &nbsp;
 </a></h5>
 <p><strong>No.</strong> It is only needed for <code>ClickInput</code> and for gamepad haptics. Everything else works with uGUI and UI Toolkit.</p>
+
+<h5 id="_can-i-route-real-clicks-through-an-audio-mixer-or-keep-them-audible-while-paused_" class="heading"><em>Can I route Real Clicks through an Audio Mixer or keep them audible while paused?</em> <a href="#_can-i-route-real-clicks-through-an-audio-mixer-or-keep-them-audible-while-paused_" aria-labelledby="_can-i-route-real-clicks-through-an-audio-mixer-or-keep-them-audible-while-paused_">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p><strong>Yes.</strong> Use <code>ClickVoices.OutputMixerGroup</code> to assign a mixer group, <code>ClickVoices.MasterVolume</code> for global level control, and <code>ClickVoices.IgnoreListenerPause</code> (enabled by default) so pause-menu buttons keep sounding when <code>AudioListener.pause = true</code>.</p>
+
+<h5 id="_does-real-clicks-work-on-webgl-and-mobile_" class="heading"><em>Does Real Clicks work on WebGL and mobile?</em> <a href="#_does-real-clicks-work-on-webgl-and-mobile_" aria-labelledby="_does-real-clicks-work-on-webgl-and-mobile_">
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- <i class="fas fa-link anchor"></i> --><svg class="svg-inline--fa fas fa-link anchor" fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 640 512"><path d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"/></svg>
+
+    &nbsp;
+</a></h5>
+<p><strong>Yes.</strong> Real Clicks uses standard <code>AudioSource</code> playback with no Burst or <code>OnAudioFilterRead</code> dependency, so it works on every platform supported by Unity.</p>
 <hr />
 
 <h2 id="support" class="heading">Support <a href="#support" aria-labelledby="support">
@@ -14328,6 +15272,11 @@ You can find the licenses in the file `Third Party Notices.md` included with the
 
   <ul>
     <li><a href="#effects">🎛️ Effects</a>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
+    <li><a href="#real-clicks">🖱️ Real Clicks</a>
       <ul>
         <li></li>
       </ul>
